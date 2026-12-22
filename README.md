@@ -1,6 +1,6 @@
 ![Un solo débito. Dos intentos de pago, una sola transferencia.](.github/portada/es.png)
 
-[English](README.en.md) · [Probar en el navegador](https://andres-simahan.web.app/atalaya.html#wallet-case) · [Ver el resultado](resultado.md)
+[English](README.en.md) · [Probar en el navegador](https://cyberwallet-lab.onrender.com/) · [Ver el resultado](resultado.md)
 
 # ¿Le cobraron dos veces a Ana?
 
@@ -36,7 +36,7 @@ El primero ejecuta los casos y comprueba que la [tabla guardada](resultado.md) s
 
 Un comprobante viejo tiene que conservar el saldo que dejó **en su momento**. Reenviarlo mañana no debería cambiar lo que aparece hoy en el extracto. Hay una prueba específica para esa diferencia.
 
-El ejemplo usa una instancia, importes ficticios en centavos y almacenamiento temporal. No abre conexiones. Probar dos solicitudes en el mismo proceso deja pendientes el aislamiento en base de datos, los reinicios y la concurrencia entre réplicas. La [historia interactiva](https://andres-simahan.web.app/atalaya.html#wallet-case) y la [billetera con servidor](https://cyberwallet-lab.onrender.com/) son demostraciones separadas, con sus propios datos.
+El ejemplo usa una instancia, importes ficticios en centavos y almacenamiento temporal. No abre conexiones. Probar dos solicitudes en el mismo proceso deja pendientes el aislamiento en base de datos, los reinicios y la concurrencia entre réplicas. La [billetera con servidor](https://cyberwallet-lab.onrender.com/) es una demostración separada, con sus propios datos.
 
 ---
 

@@ -1,6 +1,6 @@
 ![One debit. Two payment attempts, one transfer.](.github/portada/en.png)
 
-[Español](README.md) · [Try the browser scenario](https://andres-simahan.web.app/atalaya-en.html#wallet-case) · [Generated report in Spanish](resultado.md)
+[Español](README.md) · [Try it in the browser, in Spanish](https://cyberwallet-lab.onrender.com/) · [Generated report in Spanish](resultado.md)
 
 # Was Ana charged twice?
 
@@ -36,7 +36,7 @@ The first command runs the tests and checks the [saved report](resultado.md) aga
 
 An old receipt should show the balance **at the time of the transfer**. Replaying it tomorrow must leave today's balance intact. There is a dedicated test for that distinction.
 
-This exercise uses a single process, synthetic amounts in cents and temporary state. It opens no network connections. Overlapping requests within one process do not establish transaction isolation or behavior across restarts or replicas. The [interactive story](https://andres-simahan.web.app/atalaya-en.html#wallet-case) and the [Java-backed wallet](https://cyberwallet-lab.onrender.com/) are separate demonstrations with their own data.
+This exercise uses a single process, synthetic amounts in cents and temporary state. It opens no network connections. Overlapping requests within one process do not establish transaction isolation or behavior across restarts or replicas. The [Java-backed wallet](https://cyberwallet-lab.onrender.com/) is a separate demonstration with its own data.
 
 ---
 
