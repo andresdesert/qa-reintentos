@@ -1,8 +1,10 @@
 ![Un solo débito. Dos intentos de pago, una sola transferencia.](.github/portada/es.png)
 
-[English](README.en.md) · [Probar en el navegador](https://cyberwallet-lab.onrender.com/) · [Ver el resultado](resultado.md)
+[English](README.en.md) · [Otra demo, separada: CyberWallet Lab](https://cyberwallet-lab.onrender.com/) · [Ver el resultado](resultado.md)
 
 # ¿Le cobraron dos veces a Ana?
+
+Ejercicio en memoria, sin servidor real: muestra por qué reintentar una transferencia puede cobrarla dos veces y cómo probarlo.
 
 Ana tiene 20.000 pesos y envía 5.000. El servidor registra la transferencia, pero la respuesta se pierde. Ana vuelve a tocar el botón.
 
